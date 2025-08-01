@@ -1,0 +1,24 @@
+name = ["Apple", "Orange", "Akash","Sathi"]
+print(name)
+name.pop(0)
+print(name)
+
+
+name.append("Sai")
+print(name)
+
+
+f= [2, 5, 4, 8, 1, 54, 55]
+f.sort()
+print(f)
+
+
+f.reverse()
+print(f)
+
+f.insert(5,5454)
+print(f)
+
+print(f.pop(5))
+print(f)
+

@@ -1,0 +1,10 @@
+name = "abhiram"
+print(len(name))
+print(name.endswith("ram"))
+print(name.startswith("Abhi"))
+print(name.capitalize())
+print(name.strip())
+print(name.upper())
+print(name.lower())
+print(name.replace("abhiram", "vijay"))
+print("abh" in name)

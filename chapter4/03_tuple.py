@@ -1,0 +1,6 @@
+a=(1, 2 ,2,2, 3 , 4, 5, "Abhi", "sathi")
+i=a.count(2)
+# print(i)
+d=a.index(4)
+print(d)
+print(len(a))
